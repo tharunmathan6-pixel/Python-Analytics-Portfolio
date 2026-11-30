@@ -1,0 +1,11 @@
+# Financial Fraud Intelligence
+
+Transaction patterns and fraud indicators.
+
+## Platform
+
+Python
+
+## Project access
+
+Run project 2 in the Google Colab portfolio notebook after completing the data extraction setup. The source data is extracted from the corresponding Tableau workbook in the [project archive](https://drive.google.com/uc?export=download&id=12nW7y3WDmx2HjvA-n5I0YihE_z67i_gU).
