@@ -15,3 +15,9 @@ Run project 1 in the Google Colab portfolio notebook after completing the data e
 [Metro Interstate Traffic Volume](https://www.kaggle.com/datasets/fedesoriano/traffic-volume-dataset)
 
 Reference identified from earlier project code or matching dataset characteristics. Exact final workbook dataset version has not been independently verified.
+
+## Dashboard preview
+
+![Conceptual dashboard wireframe](dashboard-preview.svg)
+
+Illustrative layout only; not an actual rendered dashboard or data visualization.
