@@ -15,3 +15,9 @@ Run project 4 in the Google Colab portfolio notebook after completing the data e
 [Crop Production in India](https://www.kaggle.com/datasets/abhinand05/crop-production-in-india)
 
 Reference identified from earlier project code or matching dataset characteristics. Exact final workbook dataset version has not been independently verified.
+
+## Dashboard preview
+
+![Conceptual dashboard wireframe](dashboard-preview.svg)
+
+Illustrative layout only; not an actual rendered dashboard or data visualization.
