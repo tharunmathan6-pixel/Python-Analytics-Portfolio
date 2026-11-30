@@ -12,4 +12,6 @@ Run project 6 in the Google Colab portfolio notebook after completing the data e
 
 ## Dataset reference
 
-Global monthly temperature data. Exact original publisher and dataset URL have not yet been established; no unverified URL is asserted.
+[Berkeley Earth Surface Temperature](https://www.kaggle.com/datasets/berkeleyearth/climate-change-earth-surface-temperature-data)
+
+Reference from earlier project code or matching dataset characteristics; exact final workbook version has not been independently verified.
