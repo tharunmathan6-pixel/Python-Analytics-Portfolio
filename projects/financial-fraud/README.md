@@ -15,3 +15,9 @@ Run project 2 in the Google Colab portfolio notebook after completing the data e
 [Credit Card Fraud Detection](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 
 Reference identified from earlier project code or matching dataset characteristics. Exact final workbook dataset version has not been independently verified.
+
+## Dashboard preview
+
+![Conceptual dashboard wireframe](dashboard-preview.svg)
+
+Illustrative layout only; not an actual rendered dashboard or data visualization.
